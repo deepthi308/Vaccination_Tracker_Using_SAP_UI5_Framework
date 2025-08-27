@@ -1,0 +1,112 @@
+{
+    "data": [
+        {
+            "vaccinationName": "Typhoid Conjugate Vaccine (TCV)",
+            "company": "Bharat Biotech",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "PCV20 (Prevnar 20)",
+            "company": "Pfizer",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "Influenza Vaccine",
+            "company": "GSK / Various",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "RSV Vaccine",
+            "company": "GSK",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "RSV Vaccine",
+            "company": "Pfizer",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "RSV Monoclonal",
+            "company": "Sanofi/AstraZeneca",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "Meningococcal Pentavalent",
+            "company": "Pfizer",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "Meningococcal Pentavalent",
+            "company": "GSK",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "Dengue Vaccine",
+            "company": "Takeda",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "Dengue Vaccine",
+            "company": "Sanofi Pasteur",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "COVID‑19",
+            "company": "Pfizer / Moderna",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "COVID‑19",
+            "company": "Arcturus Therapeutics",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "Chikungunya Vaccine",
+            "company": "Valneva",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "Chikungunya Vaccine",
+            "company": "Bavarian Nordic",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "Herpes Zoster Vaccine",
+            "company": "GSK",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "Hepatitis E Vaccine",
+            "company": "Urhik",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        },
+        {
+            "vaccinationName": "Rotavirus Vaccine",
+            "company": "Bharat Biotech",
+            "approvalDate": "2023-04-28",
+            "type": "Oral"
+        },
+        {
+            "vaccinationName": "Typhoid Vi Conjugate",
+            "company": "Bharat Biotech",
+            "approvalDate": "2023-04-28",
+            "type": "Injectable"
+        }
+    ]
+}

@@ -1,0 +1,163 @@
+<mvc:View
+    controllerName="com.mandeeplology.zvaccinationtracker.controller.FirstView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:unified="sap.ui.unified"
+>
+    <Page
+        id="page"
+        title="{i18n>title}"
+        enableScrolling="false"
+    >
+        <customHeader>
+            <Toolbar>
+                <ToolbarSpacer />
+                <Title
+                    text="Vaccination Tracker"
+                    level="H1"
+                />
+                <ToolbarSpacer />
+            </Toolbar>
+        </customHeader>
+
+        <subHeader>
+            <Toolbar>
+                <ToolbarSpacer />
+
+                <RadioButton
+                    text="Table Format"
+                    valueState="Success"
+                    groupName="groupA"
+                    selected="{oViewConfigModel>/table}"
+                />
+                <RadioButton
+                    text="Calender Format"
+                    valueState="Warning"
+                    groupName="groupA"
+                    selected="{oViewConfigModel>/calendar}"
+                />
+                <ToolbarSpacer />
+            </Toolbar>
+        </subHeader>
+
+        <content>
+            <FlexBox
+                height="100vh"
+                direction="Column"
+                justifyContent="Center"
+                alignItems="Center"
+                class="sapUiMediumMarginTop"
+            >
+                <ScrollContainer
+                    height="74vh"
+                    width="81vw"
+                    vertical="true"
+                    horizontal="true"
+                >
+                    <Table
+                        id="idVaccinationTable"
+                        items="{
+			path: 'oVaccinationModel>/data',
+			sorter: {
+				path: 'vaccinationName'
+			}
+		}"
+                        sticky="ColumnHeaders"
+                        visible="{= ${oViewConfigModel>/table} ? true : false}"
+                    >
+                        <columns>
+                            <Column
+                                minScreenWidth="Tablet"
+                                demandPopin="true"
+                            >
+                                <Text text="Vaccination Name" />
+                            </Column>
+                            <Column
+                                minScreenWidth="Tablet"
+                                demandPopin="true"
+                            >
+                                <Text text="Company" />
+                            </Column>
+                            <Column
+                                minScreenWidth="Tablet"
+                                demandPopin="true"
+                            >
+                                <Text text="Date Given / To Be Given" />
+                            </Column>
+                            <Column
+                                minScreenWidth="Tablet"
+                                demandPopin="true"
+                            >
+                                <Text text="Type of Vaccination" />
+                            </Column>
+                        </columns>
+                        <items>
+                            <ColumnListItem vAlign="Middle">
+                                <cells>
+                                    <Text
+                                        text="{oVaccinationModel>vaccinationName}"
+                                    />
+                                    <Text text="{oVaccinationModel>company}" />
+                                    <Text
+                                        text="{oVaccinationModel>sStartDate}"
+                                    />
+                                    <Text text="{oVaccinationModel>type}" />
+                                </cells>
+                            </ColumnListItem>
+                        </items>
+                    </Table>
+
+                    <SinglePlanningCalendar
+                        id="SPC1"
+                        class="sapUiSmallMarginTop"
+                        title="My Calendar"
+                        viewChange="handleViewChange"
+                        appointmentSelect="handleAppointmentSelect"
+                        headerDateSelect="handleHeaderDateSelect"
+                        startDateChange="handleStartDateChange"
+                        appointmentDrop="handleAppointmentDrop"
+                        appointmentResize="handleAppointmentResize"
+                        appointmentCreate="handleAppointmentCreateDnD"
+                        moreLinkPress="handleMoreLinkPress"
+                        startDate="{path: '/startDate'}"
+                        enableAppointmentsDragAndDrop="{settings>/enableAppointmentsDragAndDrop}"
+                        enableAppointmentsResize="{settings>/enableAppointmentsResize}"
+                        enableAppointmentsCreate="{settings>/enableAppointmentsCreate}"
+                        stickyMode="{settings>/stickyMode}"
+                        appointments="{oVaccinationModel>/data}"
+                        visible="{= ${oViewConfigModel>/calendar} ? true : false}"
+                    >
+                        <views>
+                            <SinglePlanningCalendarDayView
+                                key="DayView"
+                                title="Day"
+                            />
+                            <SinglePlanningCalendarWorkWeekView
+                                key="WorkWeekView"
+                                title="Work Week"
+                            />
+                            <SinglePlanningCalendarWeekView
+                                key="WeekView"
+                                title="Week"
+                            />
+                            <SinglePlanningCalendarMonthView
+                                key="MonthView"
+                                title="Month"
+                            />
+                        </views>
+                        <appointments>
+                            <unified:CalendarAppointment
+                                title="{oVaccinationModel>vaccinationName}"
+                                text="{oVaccinationModel>type}"
+                                type="{oVaccinationModel>color}"
+                                icon="{icon}"
+                                startDate="{oVaccinationModel>startDate}"
+                                endDate="{oVaccinationModel>endDate}"
+                            />
+                        </appointments>
+                    </SinglePlanningCalendar>
+                </ScrollContainer>
+            </FlexBox>
+        </content>
+    </Page>
+</mvc:View>
